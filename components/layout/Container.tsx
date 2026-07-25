@@ -3,12 +3,7 @@ import type { ReactNode } from "react";
 import { cn } from "@/utils";
 
 type ContainerElement =
-  | "div"
-  | "section"
-  | "main"
-  | "article"
-  | "header"
-  | "footer";
+  "div" | "section" | "main" | "article" | "header" | "footer";
 
 interface ContainerProps {
   children?: ReactNode;
