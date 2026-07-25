@@ -1,0 +1,39 @@
+/**
+ * Design tokens — raw values only.
+ * Source of truth: docs/04_DESIGN_SYSTEM.md
+ * Never reference these hex/px values directly in components; use the
+ * semantic layer in variables.css (or Tailwind utilities it generates).
+ */
+
+:root {
+  /* Color — primary */
+  --token-color-navy: #01152d;
+  --token-color-blue: #014f9d;
+  --token-color-white: #ffffff;
+  --token-color-gray-light: #eff4f9;
+
+  /* Color — supporting */
+  --token-color-blue-glow: rgba(1, 79, 157, 0.35);
+  --token-color-muted: #7d8ba1;
+  --token-color-success: #1fae6e;
+  --token-color-warning: #e5a73b;
+  --token-color-error: #e5484d;
+
+  /* Typography */
+  --token-font-sans: var(--font-geist-sans);
+  --token-font-mono: var(--font-geist-mono);
+
+  /* Spacing scale */
+  --token-space-sm: 0.75rem;
+  --token-space-md: 1.5rem;
+  --token-space-lg: 3rem;
+  --token-space-xl: 6rem;
+
+  /* Radius — subtle, enterprise, never exaggerated */
+  --token-radius-sm: 0.25rem;
+  --token-radius-md: 0.5rem;
+  --token-radius-lg: 0.75rem;
+
+  /* Grid */
+  --token-container-max: 1440px;
+}

@@ -1,0 +1,18 @@
+/**
+ * Global motion safety net.
+ * Scene/UI animation timelines are introduced in later phases (GSAP,
+ * ScrollTrigger). This file only guarantees prefers-reduced-motion is
+ * respected at the platform level ahead of that work.
+ * Source of truth: docs/05_MOTION_GUIDELINES.md
+ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

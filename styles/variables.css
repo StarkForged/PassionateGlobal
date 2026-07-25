@@ -1,0 +1,54 @@
+/**
+ * Semantic layer — maps raw tokens to usage-based names and exposes them
+ * to Tailwind v4 via @theme inline, so utilities like `bg-background`,
+ * `text-primary`, `rounded-md`, etc. read from design tokens rather than
+ * hardcoded values.
+ * Source of truth: docs/04_DESIGN_SYSTEM.md
+ */
+
+:root {
+  --color-background: var(--token-color-navy);
+  --color-foreground: var(--token-color-white);
+  --color-surface: var(--token-color-gray-light);
+  --color-primary: var(--token-color-blue);
+  --color-primary-glow: var(--token-color-blue-glow);
+  --color-muted: var(--token-color-muted);
+  --color-success: var(--token-color-success);
+  --color-warning: var(--token-color-warning);
+  --color-error: var(--token-color-error);
+
+  --radius-sm: var(--token-radius-sm);
+  --radius-md: var(--token-radius-md);
+  --radius-lg: var(--token-radius-lg);
+
+  --spacing-sm: var(--token-space-sm);
+  --spacing-md: var(--token-space-md);
+  --spacing-lg: var(--token-space-lg);
+  --spacing-xl: var(--token-space-xl);
+
+  --container-max: var(--token-container-max);
+}
+
+@theme inline {
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-foreground);
+  --color-surface: var(--color-surface);
+  --color-primary: var(--color-primary);
+  --color-primary-glow: var(--color-primary-glow);
+  --color-muted: var(--color-muted);
+  --color-success: var(--color-success);
+  --color-warning: var(--color-warning);
+  --color-error: var(--color-error);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+
+  --spacing-sm: var(--spacing-sm);
+  --spacing-md: var(--spacing-md);
+  --spacing-lg: var(--spacing-lg);
+  --spacing-xl: var(--spacing-xl);
+
+  --font-sans: var(--token-font-sans);
+  --font-mono: var(--token-font-mono);
+}
